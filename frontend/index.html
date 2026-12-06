@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
-  <title>TELLIN // Institutional Crypto Quantitative, Geopolitical & Analytical Terminal</title>
+  <title>TELLIN - Crypto Quantitative & Geopolitical Terminal</title>
 
   <!-- Google Fonts: Plus Jakarta Sans (Headings & UI) + JetBrains Mono (Data & Numerals) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1079,7 +1079,7 @@
     <!-- ── TAB 1: CUSTOMIZABLE MOVEABLE CHARTS & SCREENER ────────────────────── -->
     <div id="pane_tv" class="tab-pane active">
       <div id="tv_not_found_alert" class="alert-banner">
-        <strong>[ ✖ SYMBOL NOT FOUND ON TRADINGVIEW ]</strong>
+        <strong>[ SYMBOL NOT FOUND ON TRADINGVIEW ]</strong>
         <span id="tv_not_found_text">The requested symbol does not exist in TradingView crypto feeds.</span>
       </div>
 
@@ -1258,8 +1258,8 @@
       <div class="memo-dossier">
         <div class="memo-top-bar">
           <div>
-            <span class="dim" style="font-size:9px; text-transform:uppercase; letter-spacing:0.06em;">INSTITUTIONAL QUANTITATIVE INTELLIGENCE</span>
-            <h2 style="font-family:var(--sans); font-size:18px; font-weight:800; color:#fff; margin-top:2px;" id="memo_asset_title">BITCOIN (BTC) // MACRO INTELLIGENCE &amp; BEHAVIORAL DOSSIER</h2>
+            <span class="dim" style="font-size:9px; text-transform:uppercase; letter-spacing:0.06em;">QUANTITATIVE RESEARCH MEMO</span>
+            <h2 style="font-family:var(--sans); font-size:18px; font-weight:800; color:#fff; margin-top:2px;" id="memo_asset_title">BITCOIN (BTC) - MACRO &amp; BEHAVIORAL MEMO</h2>
           </div>
           <div class="memo-meta-chips">
             <span>STAGE: <strong id="memo_chip_stage" class="pos">--</strong></span>
@@ -1311,7 +1311,7 @@
         <div style="background:var(--surface); border:1px solid var(--line-bright); border-left: 2px solid var(--amber); padding:10px 12px; margin-top:10px;">
           <strong style="color:var(--amber); font-size:10px; letter-spacing:0.04em; text-transform:uppercase;">RETAIL CONSIDERATION &amp; STRATEGIC WARNING:</strong>
           <p id="whale_retail_warning" style="font-size:11px; color:#ffffff; line-height:1.55; margin-top:3px;">
-            Analyzing institutional absorption and retail speculation parameters...
+            Analyzing smart money and retail positioning...
           </p>
         </div>
       </div>
@@ -1565,7 +1565,7 @@
               <button class="btn-win-ctrl" onclick="setWindowPresetSize('${w.id}', 580, 360)" title="Medium">MD</button>
               <button class="btn-win-ctrl" onclick="setWindowPresetSize('${w.id}', 780, 460)" title="Large">LG</button>
               <button class="btn-win-ctrl" onclick="toggleWindowMax('${w.id}')" title="Maximize">◻</button>
-              <button class="btn-win-ctrl btn-win-close" onclick="removeChartWindow('${w.id}')" title="Close window">✖</button>
+              <button class="btn-win-ctrl btn-win-close" onclick="removeChartWindow('${w.id}')" title="Close window" aria-label="Close window">&times;</button>
             </div>
           </div>
           <div class="chart-window-body">
@@ -2037,7 +2037,7 @@
 
     function renderMemoUI(res) {
       const m = res.memorandum;
-      document.getElementById("memo_asset_title").textContent = `${res.coin_name} (${res.symbol}) // MACRO INTELLIGENCE & BEHAVIORAL DOSSIER`;
+      document.getElementById("memo_asset_title").textContent = `${res.coin_name} (${res.symbol}) - MACRO & BEHAVIORAL MEMO`;
       document.getElementById("memo_chip_stage").textContent = m.memorandum_header ? m.memorandum_header.emotional_stage : "Optimism";
       document.getElementById("memo_chip_fng").textContent = `${res.fng_summary.value}/100 (${res.fng_summary.classification})`;
       document.getElementById("memo_chip_health").textContent = (m.memorandum_header ? m.memorandum_header.quant_health_score : 75) + "/100";
